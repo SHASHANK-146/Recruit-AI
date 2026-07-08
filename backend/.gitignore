@@ -1,0 +1,41 @@
+# ===========================
+# Python
+# ===========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.py[oc]
+*.egg-info/
+build/
+dist/
+wheels/
+
+# Virtual Environment
+.venv/
+backend/.venv/
+
+# Environment Variables
+.env
+
+# ===========================
+# Node.js
+# ===========================
+frontend/node_modules/
+frontend/dist/
+
+# ===========================
+# VS Code
+# ===========================
+.vscode/
+
+# ===========================
+# OS Files
+# ===========================
+.DS_Store
+Thumbs.db
+
+# ===========================
+# Logs
+# ===========================
+*.log
